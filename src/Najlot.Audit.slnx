@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Najlot.Audit.Benchmarks/Najlot.Audit.Benchmarks.csproj" />
+  <Project Path="Najlot.Audit.SourceGenerator/Najlot.Audit.SourceGenerator.csproj" />
+  <Project Path="Najlot.Audit.Tests/Najlot.Audit.Tests.csproj" />
+  <Project Path="Najlot.Audit/Najlot.Audit.csproj" />
+</Solution>
